@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Apple Liquid Glass — Dark Mode (Primary) -->
+    <color name="apple_bg_top">#000000</color>
+    <color name="apple_bg_mid">#0A0B0F</color>
+    <color name="apple_bg_bottom">#050608</color>
+
+    <color name="apple_glass_fill">#AD1C1C1E</color>
+    <color name="apple_glass_fill_accent">#C2242428</color>
+    <color name="apple_glass_fill_pill">#CC1C1C1E</color>
+    <color name="apple_glass_fill_tile">#A81C1C1E</color>
+    <color name="apple_glass_stroke">#26FFFFFF</color>
+    <color name="apple_glass_stroke_accent">#3DFFFFFF</color>
+    <color name="apple_glass_highlight">#30FFFFFF</color>
+    <color name="apple_dialog_surface">#1C1C1E</color>
+
+    <color name="apple_text_primary">#F5F5F7</color>
+    <color name="apple_text_secondary">#AEAEB2</color>
+    <color name="apple_text_tertiary">#8E8E93</color>
+
+    <!-- Restrained Apple semantic state colors -->
+    <color name="apple_accent_blue">#0A84FF</color>
+    <color name="apple_state_connected">#30D158</color>
+    <color name="apple_state_connecting">#0A84FF</color>
+    <color name="apple_state_disconnected">#8E8E93</color>
+    <color name="apple_state_error">#FF453A</color>
+    <color name="apple_accent_purple">#BF5AF2</color>
+
+    <color name="apple_badge_bg">#24FFFFFF</color>
+    <color name="apple_divider">#1FFFFFFF</color>
+</resources>

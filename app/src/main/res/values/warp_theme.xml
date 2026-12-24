@@ -1,0 +1,45 @@
+<resources>
+    <color name="liquid_bg">@color/apple_bg_top</color>
+    <color name="liquid_glass_card">@color/apple_glass_fill</color>
+    <color name="liquid_glass_nav">@color/apple_glass_fill_pill</color>
+    <color name="liquid_cyan">@color/apple_accent_blue</color>
+    <color name="liquid_mint">@color/apple_state_connected</color>
+    <color name="liquid_indigo">@color/apple_accent_purple</color>
+    <color name="liquid_text_primary">@color/apple_text_primary</color>
+    <color name="liquid_text_secondary">@color/apple_text_secondary</color>
+
+    <style name="Theme.WarpMihomo.Dark" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/apple_accent_blue</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/apple_badge_bg</item>
+        <item name="colorOnPrimaryContainer">@color/apple_text_primary</item>
+        <item name="colorSecondary">@color/apple_state_connected</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">@color/apple_badge_bg</item>
+        <item name="colorOnSecondaryContainer">@color/apple_text_primary</item>
+        <item name="colorSurface">@color/apple_bg_top</item>
+        <item name="colorSurfaceContainer">@color/apple_dialog_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/apple_glass_fill_accent</item>
+        <item name="colorOnSurface">@color/apple_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/apple_text_secondary</item>
+        <item name="colorOutline">@color/apple_glass_stroke</item>
+        <item name="android:windowBackground">@color/apple_bg_top</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.WarpMihomo.GlassDialog</item>
+    </style>
+
+    <style name="ThemeOverlay.WarpMihomo.GlassDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/apple_dialog_surface</item>
+        <item name="colorOnSurface">@color/apple_text_primary</item>
+        <item name="colorPrimary">@color/apple_accent_blue</item>
+    </style>
+
+    <style name="Widget.WarpMihomo.GlassNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/apple_badge_bg</item>
+        <item name="android:width">60dp</item>
+        <item name="android:height">32dp</item>
+    </style>
+
+    <color name="nav_item_color_selected">@color/apple_accent_blue</color>
+</resources>

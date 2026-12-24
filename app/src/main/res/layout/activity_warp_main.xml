@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_liquid_obsidian">
+
+    <!-- Subtle ambient blurred glass layer (restrained, Dark & Light aware) -->
+    <View
+        android:id="@+id/ambientGlowView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.35"
+        android:background="@drawable/bg_ambient_glow" />
+
+    <!-- Content fragments fill full height (scroll views apply 104dp bottom padding) -->
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Floating iOS Liquid Glass Tab Bar with spring-sliding droplet -->
+    <com.github.kr328.clash.warp.ui.AppleLiquidTabBar
+        android:id="@+id/floatingNavCard"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_gravity="bottom"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="12dp"
+        android:elevation="12dp" />
+</FrameLayout>
